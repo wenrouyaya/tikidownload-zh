@@ -1,0 +1,7 @@
+.archive-dependency/
+.torrent-dependency/
+build-output/
+*.backup.*
+DerivedData/
+xcuserdata/
+.DS_Store

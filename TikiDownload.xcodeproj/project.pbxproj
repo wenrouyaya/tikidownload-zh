@@ -1,0 +1,88 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+ F40000000000000000000001 = {isa = PBXTargetDependency; target = D10000000000000000000003; targetProxy = F40000000000000000000002; };
+ F40000000000000000000002 = {isa = PBXContainerItemProxy; containerPortal = D10000000000000000000002; proxyType = 1; remoteGlobalIDString = D10000000000000000000003; remoteInfo = TikiDownloadLiveActivity; };
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* TikiDownloadApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* TikiDownloadApp.swift */; };
+		A10000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* ContentView.swift */; };
+		A10000000000000000000003 /* DownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* DownloadManager.swift */; };
+		A10000000000000000000004 /* DownloadItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* DownloadItem.swift */; };
+		A10000000000000000000005 /* BrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* BrowserView.swift */; };
+        A20000000000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000001 /* Assets.xcassets */; };
+        A10000000000000000000007 /* TikiDownloadActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000007; };
+        A10000000000000000000008 /* Live Activity Extension in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = B10000000000000000000008; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+        A10000000000000000000009 /* TikiDownloadLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000009; };
+        A10000000000000000000010 /* TikiDownloadActivityAttributes.swift in Extension Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000007; };
+        A10000000000000000000011 = {isa = PBXBuildFile; fileRef = B10000000000000000000011; };
+        A10000000000000000000012 = {isa = PBXBuildFile; fileRef = B10000000000000000000012; };
+        A10000000000000000000014 = {isa = PBXBuildFile; fileRef = B10000000000000000000014; };
+        A10000000000000000000016 = {isa = PBXBuildFile; fileRef = B10000000000000000000016; };
+        A10000000000000000000018 = {isa = PBXBuildFile; fileRef = B10000000000000000000018; };
+        A10000000000000000000019 = {isa = PBXBuildFile; fileRef = B10000000000000000000019; };
+/* End PBXBuildFile section */
+/* Begin PBXFileReference section */
+		B10000000000000000000001 /* TikiDownloadApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TikiDownloadApp.swift; sourceTree = "<group>"; };
+		B10000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B10000000000000000000003 /* DownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadManager.swift; sourceTree = "<group>"; };
+		B10000000000000000000004 /* DownloadItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadItem.swift; sourceTree = "<group>"; };
+		B10000000000000000000005 /* TikiDownload.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TikiDownload.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000006 /* BrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowserView.swift; sourceTree = "<group>"; };
+        B20000000000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+        B10000000000000000000007 /* TikiDownloadActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TikiDownloadActivityAttributes.swift; sourceTree = "<group>"; };
+        B10000000000000000000008 /* TikiDownloadLiveActivity.appex */ = {isa = PBXFileReference; explicitFileType = wrapper.app-extension; includeInIndex = 0; path = TikiDownloadLiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+        B10000000000000000000009 /* TikiDownloadLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TikiDownloadLiveActivity.swift; sourceTree = "<group>"; };
+        B10000000000000000000011 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TikiArchive.swift; sourceTree = "<group>"; };
+        B10000000000000000000012 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = ArchiveBridge.c; sourceTree = "<group>"; };
+        B10000000000000000000013 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ArchiveBridge.h; sourceTree = "<group>"; };
+        B10000000000000000000014 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TorrentCenter.swift; sourceTree = "<group>"; };
+        B10000000000000000000015 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TorrentBridge.h; sourceTree = "<group>"; };
+        B10000000000000000000016 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = SmartHTTP.c; sourceTree = "<group>"; };
+        B10000000000000000000017 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SmartHTTP.h; sourceTree = "<group>"; };
+        B10000000000000000000018 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DropDriveUpload.swift; sourceTree = "<group>"; };
+        B10000000000000000000019 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectUploadStreams.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+/* Begin PBXGroup section */
+		C10000000000000000000001 = {isa = PBXGroup; children = (C10000000000000000000002, C10000000000000000000003, C10000000000000000000004,); sourceTree = "<group>"; };
+		C10000000000000000000002 /* TikiDownload */ = {isa = PBXGroup; children = (B10000000000000000000001, B10000000000000000000002, B10000000000000000000003, B10000000000000000000004, B10000000000000000000006, B20000000000000000000001, B10000000000000000000007, B10000000000000000000011, B10000000000000000000012, B10000000000000000000013, B10000000000000000000014, B10000000000000000000015, B10000000000000000000016, B10000000000000000000017, B10000000000000000000018, B10000000000000000000019,); path = TikiDownload; sourceTree = "<group>"; };
+		C10000000000000000000003 /* Products */ = {isa = PBXGroup; children = (B10000000000000000000005, B10000000000000000000008,); name = Products; sourceTree = "<group>"; };
+        C10000000000000000000004 /* TikiDownloadLiveActivity */ = {isa = PBXGroup; children = (B10000000000000000000009,); path = TikiDownloadLiveActivity; sourceTree = "<group>"; };
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+		D10000000000000000000001 /* TikiDownload */ = {isa = PBXNativeTarget; buildConfigurationList = E10000000000000000000002; buildPhases = (F10000000000000000000001, F10000000000000000000002, F20000000000000000000001, F30000000000000000000001,); buildRules = (); dependencies = (F40000000000000000000001,); name = TikiDownload; productName = TikiDownload; productReference = B10000000000000000000005; productType = "com.apple.product-type.application"; };
+        D10000000000000000000003 /* TikiDownloadLiveActivity */ = {isa = PBXNativeTarget; buildConfigurationList = E10000000000000000000003; buildPhases = (F10000000000000000000003, F10000000000000000000004,); buildRules = (); dependencies = (); name = TikiDownloadLiveActivity; productName = TikiDownloadLiveActivity; productReference = B10000000000000000000008; productType = "com.apple.product-type.app-extension"; };
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+		D10000000000000000000002 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; TargetAttributes = {D10000000000000000000001 = {CreatedOnToolsVersion = 16.0; }; }; }; buildConfigurationList = E10000000000000000000001; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base,); mainGroup = C10000000000000000000001; productRefGroup = C10000000000000000000003; projectDirPath = ""; projectRoot = ""; targets = (D10000000000000000000001, D10000000000000000000003,); };
+/* End PBXProject section */
+/* Begin PBXSourcesBuildPhase section */
+		F10000000000000000000001 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000001, A10000000000000000000002, A10000000000000000000003, A10000000000000000000004, A10000000000000000000005, A10000000000000000000007, A10000000000000000000011, A10000000000000000000012, A10000000000000000000014, A10000000000000000000016, A10000000000000000000018, A10000000000000000000019,); runOnlyForDeploymentPostprocessing = 0; };
+        F10000000000000000000003 /* Extension Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000009, A10000000000000000000010,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+/* Begin PBXFrameworksBuildPhase section */
+		F10000000000000000000002 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXResourcesBuildPhase section */
+        F20000000000000000000001 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A20000000000000000000001 /* Assets.xcassets in Resources */,); runOnlyForDeploymentPostprocessing = 0; };
+        F10000000000000000000004 /* Extension Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        F30000000000000000000001 /* Embed App Extensions */ = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (A10000000000000000000008,); name = "Embed App Extensions"; runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+/* Begin XCBuildConfiguration section */
+		G10000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Debug; };
+		G10000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Release; };
+		G10000000000000000000003 /* Debug target */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = TikiDownload; MARKETING_VERSION = 2.4.1; CURRENT_PROJECT_VERSION = 2401; INFOPLIST_KEY_UIFileSharingEnabled = YES; INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES; INFOPLIST_KEY_NSSupportsLiveActivities = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; SWIFT_OBJC_BRIDGING_HEADER = "TikiDownload/ArchiveBridge.h"; HEADER_SEARCH_PATHS = ("$(inherited)", "$(SRCROOT)/.archive-dependency/ios/include"); LIBRARY_SEARCH_PATHS = ("$(inherited)", "$(SRCROOT)/.archive-dependency/ios/lib", "$(SRCROOT)/.torrent-dependency/ios/lib"); OTHER_LDFLAGS = ("$(inherited)", "-larchive", "-lz", "-liconv", "-ltiki_torrent", "-lssl", "-lcrypto", "-lc++", "-framework", "Security", "-framework", "SystemConfiguration", "-framework", "CoreFoundation"); PRODUCT_BUNDLE_IDENTIFIER = com.tiki.TikiDownload; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+		G10000000000000000000004 /* Release target */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = TikiDownload; MARKETING_VERSION = 2.4.1; CURRENT_PROJECT_VERSION = 2401; INFOPLIST_KEY_UIFileSharingEnabled = YES; INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES; INFOPLIST_KEY_NSSupportsLiveActivities = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; SWIFT_OBJC_BRIDGING_HEADER = "TikiDownload/ArchiveBridge.h"; HEADER_SEARCH_PATHS = ("$(inherited)", "$(SRCROOT)/.archive-dependency/ios/include"); LIBRARY_SEARCH_PATHS = ("$(inherited)", "$(SRCROOT)/.archive-dependency/ios/lib", "$(SRCROOT)/.torrent-dependency/ios/lib"); OTHER_LDFLAGS = ("$(inherited)", "-larchive", "-lz", "-liconv", "-ltiki_torrent", "-lssl", "-lcrypto", "-lc++", "-framework", "Security", "-framework", "SystemConfiguration", "-framework", "CoreFoundation"); PRODUCT_BUNDLE_IDENTIFIER = com.tiki.TikiDownload; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+        G10000000000000000000005 /* Extension Debug */ = {isa = XCBuildConfiguration; buildSettings = {APPLICATION_EXTENSION_API_ONLY = YES; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = TikiDownloadLiveActivity/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 16.2; MARKETING_VERSION = 2.4.1; CURRENT_PROJECT_VERSION = 2401; PRODUCT_BUNDLE_IDENTIFIER = com.tiki.TikiDownload.LiveActivity; PRODUCT_NAME = "$(TARGET_NAME)"; SKIP_INSTALL = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+        G10000000000000000000006 /* Extension Release */ = {isa = XCBuildConfiguration; buildSettings = {APPLICATION_EXTENSION_API_ONLY = YES; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = TikiDownloadLiveActivity/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 16.2; MARKETING_VERSION = 2.4.1; CURRENT_PROJECT_VERSION = 2401; PRODUCT_BUNDLE_IDENTIFIER = com.tiki.TikiDownload.LiveActivity; PRODUCT_NAME = "$(TARGET_NAME)"; SKIP_INSTALL = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+		E10000000000000000000001 = {isa = XCConfigurationList; buildConfigurations = (G10000000000000000000001, G10000000000000000000002,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		E10000000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (G10000000000000000000003, G10000000000000000000004,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        E10000000000000000000003 = {isa = XCConfigurationList; buildConfigurations = (G10000000000000000000005, G10000000000000000000006,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = D10000000000000000000002 /* Project object */;
+}

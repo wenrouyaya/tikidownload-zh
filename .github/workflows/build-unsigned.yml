@@ -1,0 +1,34 @@
+name: build-unsigned-ipa
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: macos-14
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Show toolchain
+        run: |
+          xcodebuild -version
+          xcode-select -p
+
+      - name: Install cmake
+        run: brew install cmake || true
+
+      - name: Build dependencies + app (unsigned)
+        run: |
+          chmod +x build_tikidownload.sh prepare_archive.sh prepare_torrent.sh
+          bash build_tikidownload.sh
+
+      - name: Upload unsigned IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: TikiDownload-unsigned-ipa
+          path: build-output/TikiDownload_unsigned.ipa
+          if-no-files-found: error
+          retention-days: 14

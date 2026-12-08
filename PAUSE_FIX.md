@@ -1,0 +1,1 @@
+1.7.23: pause suspends existing URLSession tasks; resume uses same task identifiers. No automatic restart if tasks missing and progress recorded. Does not guarantee recovery after process termination or server failure. Test on device.

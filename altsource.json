@@ -1,0 +1,32 @@
+{
+  "name": "Tiki",
+  "identifier": "com.tiki.altsource",
+  "subtitle": "Apps de Tiki",
+  "description": "Fuente oficial de TikiDownload.",
+  "iconURL": "https://raw.githubusercontent.com/tikipro7/TikiDownload/main/TikiDownload/Assets.xcassets/AppIcon.appiconset/TikiDownload-AppIcon.png",
+  "website": "https://github.com/tikipro7/TikiDownload",
+  "apps": [
+    {
+      "name": "TikiDownload",
+      "bundleIdentifier": "com.tiki.TikiDownload",
+      "developerName": "Tiki",
+      "subtitle": "Gestor avanzado de descargas para iOS",
+      "localizedDescription": "Descarga, administra, recupera, transfiere y extrae archivos de gran tamaño directamente desde el iPhone.",
+      "iconURL": "https://raw.githubusercontent.com/tikipro7/TikiDownload/main/TikiDownload/Assets.xcassets/AppIcon.appiconset/TikiDownload-AppIcon.png",
+      "tintColor": "FFD60A",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.4.1",
+          "buildVersion": "2401",
+          "date": "2026-12-07",
+          "localizedDescription": "ARCHIVE OPEN FIX",
+          "downloadURL": "https://github.com/tikipro7/TikiDownload/releases/download/v2.4.1/TikiDownload_unsigned.ipa",
+          "size": 0,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
